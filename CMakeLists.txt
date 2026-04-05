@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.13)
+cmake_minimum_required(VERSION 3.13...3.27)
 
 # initialize the SDK based on PICO_SDK_PATH
 # note: this must happen before project()
@@ -28,3 +28,4 @@ target_compile_options(zx PRIVATE -save-temps -fverbose-asm)
 # create map/bin/hex/uf2 file in addition to ELF.
 pico_add_extra_outputs(zx)
 pico_set_binary_type(zx copy_to_ram)
+
